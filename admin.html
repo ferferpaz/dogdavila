@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Dog da Vila</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Cozinha</h1><p id="loja"></p></header><main>
+<form id="login"><label>Senha<input id="senha" type="password" required></label><button>Entrar</button></form>
+<p id="erro" role="alert"></p>
+<section id="painel" hidden>
+ <div class="botoes"><button data-modo="aberta">Abrir loja</button><button data-modo="fechada">Fechar loja</button><button data-modo="auto">Seguir horário</button><button id="pausa"></button></div>
+ <div id="fila"></div>
+ <details><summary>Esgotados</summary><div id="itens" class="botoes"></div></details>
+ <details><summary>QR code do site</summary><div id="qr"></div><p id="link"></p></details>
+ <button id="caixa">Fechar caixa</button>
+</section></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="config.js"></script><script src="comum.js"></script><script src="admin.js"></script></body></html>

@@ -1,0 +1,17 @@
+/* Cores de carrinho de cachorrão: vermelho do molho, amarelo da mostarda */
+/*Prévia: feito totalmente por IA, modificar depois*/
+:root{--v:#b3161b;--m:#ffc400;--t:#2a1410;--f:#fff}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:17px/1.4 system-ui,sans-serif;background:var(--f);color:var(--t)}
+header{background:var(--v);color:#fff;padding:20px 16px;border-bottom:10px solid var(--m)}
+header small{display:block}h1{margin:0;font:400 2.6rem/1 Impact,"Arial Narrow",sans-serif}
+#loja{font-weight:700}main,footer{max-width:560px;margin:auto;padding:16px}
+h2{border-bottom:3px solid var(--m)}article{border-bottom:2px dashed #c9b8b0;padding:8px 0 16px}
+input,select,textarea,button{font:inherit;width:100%;min-height:46px;padding:8px;margin:4px 0;border:1px solid #8a7570;border-radius:6px}
+button{background:var(--v);color:#fff;border:0;font-weight:700}button:disabled{opacity:.4}button.off{background:var(--t)}
+.chk{display:block;padding:6px 0}.chk input{width:auto;min-height:0;margin-right:8px}
+.linha{display:flex;gap:8px;justify-content:space-between;align-items:center}.linha button{width:auto}
+.botoes{display:flex;flex-wrap:wrap;gap:8px}.botoes button{width:auto;flex:1}
+.total,.num{font-size:2rem;font-weight:800;margin:8px 0}.brinde{background:var(--m);padding:8px}
+article.recebido{background:#fff3c4;padding:8px}#erro{color:var(--v)}
+footer a{display:inline-block;margin:6px 12px 6px 0;color:var(--v)}

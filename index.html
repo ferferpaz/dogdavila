@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog da Vila</title><meta name="theme-color" content="#b3161b">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icone.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Dog da Vila</h1><p id="loja">Consultando a loja…</p><small id="horas"></small>
+<small>Só retirada. Entregas em breve.</small></header>
+<main>
+<section id="pedido">
+ <h2>Cachorrão</h2><div id="lanches"></div>
+ <h2>Bebidas</h2><div id="bebidas"></div>
+ <h2>Seu pedido</h2><div id="resumo"></div>
+ <form id="dados">
+  <label>Observação geral<textarea name="obs" maxlength="200"></textarea></label>
+  <label>Nome<input name="nome" required maxlength="40" autocomplete="name"></label>
+  <label>Telefone com DDD<input name="tel" required type="tel" autocomplete="tel" placeholder="(53) 99999-9999"></label>
+  <label>Pagamento na retirada<select name="pag"><option>Pix</option><option>Dinheiro</option><option>Cartão</option></select></label>
+  <label id="troco" hidden>Troco para quanto? (vazio = sem troco)<input name="troco" type="number" min="0" step="0.01"></label>
+  <p id="erro" role="alert"></p><button id="enviar">Confirmar pedido</button>
+ </form>
+</section>
+<section id="status" hidden></section>
+</main>
+<footer><p id="end"></p><a id="mapa" target="_blank">Como chegar</a> <a id="abrir" target="_blank">Abrir no mapa</a>
+<a id="zap" target="_blank">WhatsApp da loja</a> <a id="share" target="_blank">Compartilhar no WhatsApp</a></footer>
+<script src="config.js"></script><script src="comum.js"></script><script src="app.js"></script></body></html>
